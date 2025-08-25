@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <button
+      id="floatingCta"
+      class="cta"
+      type="button"
+      aria-live="polite"
+      aria-label="scroll down to buy"
+    >
+      <span class="ctaLabel">Scroll Down To Buy</span>
+      <span class="ctaIcon" aria-hidden="true">
+        <svg
+          class="ctaSvg"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          role="img"
+          aria-label="cart"
+        >
+          <path
+            d="M7 6h13l-2 9H8L6 3H3"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="9.5" cy="20" r="1.5" fill="currentColor" />
+          <circle cx="17.5" cy="20" r="1.5" fill="currentColor" />
+        </svg>
+        <span id="cartBadge" class="ctaBadge" aria-hidden="true">0</span>
+      </span>
+    </button>
+
+    <section id="hero" class="hero" aria-hidden="true">
+      <canvas id="heroSeq"></canvas>
+      <div id="blackout"></div>
+    </section>
+
+    <section id="shop" class="shop" aria-labelledby="shopTitle">
+      <h2 id="shopTitle" class="visuallyHidden">airpods and suggested items</h2>
+
+      <!-- empty; script.js fills this from mock data -->
+      <article id="productCard" class="card"></article>
+
+      <!-- empty; script.js fills this from mock data -->
+      <div id="suggestions" class="sugs"></div>
+    </section>
+
+    <section class="after"></section>
+  </body>
+</html>

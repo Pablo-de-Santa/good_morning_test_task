@@ -1,0 +1,22 @@
+# AirPods — Canvas Hero → Shop (GSAP)
+
+Small front-end demo that:
+- scrubs an Apple AirPods image sequence on scroll (canvas + GSAP),
+- fades to black,
+- reveals a shop section with a main card and suggested items,
+- shows a floating CTA that moves left→right and morphs into a circular cart,
+- increments a cart badge when “Buy Now” is clicked,
+- formats prices in **CAD**.
+
+This build uses **inline data in `script.js`** (no `fetch`, no `testDB.json`, no server required).
+
+> **note:** all code in this repo is formatted with **Prettier**.  
+> run: `npx prettier@3 --write "**/*.{html,css,js}"`
+
+---
+
+## quick start
+
+### open from disk or with live server
+- Double-click `index.html`, or
+- Use VS Code **Live Server** (both work; there’s no JSON fetch - but data is json oriented, hence can be changed quickly if needed).
